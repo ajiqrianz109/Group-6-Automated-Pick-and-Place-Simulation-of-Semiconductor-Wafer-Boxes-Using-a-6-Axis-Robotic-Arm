@@ -57,6 +57,14 @@ Semiconductor wafer boxes hold delicate silicon substrates where even minor vibr
 | **End-Effector** | **OnRobot RG2** electric parallel-jaw gripper | `20 N` force, `~90 mm` open / `40.7 mm` closed, `0.08 m/s` jaw speed |
 | **Simulator** | **CoppeliaSim v4.10.0** (`UR5_wafer_box_gripper.ttt`) | **Bullet 2.78**, fixed `dt = 0.05 s` (`20 Hz`), quintic S-curve trajectory |
 
+<div align="center">
+
+![Universal Robots UR5 with OnRobot RG2 Gripper (Annotated Close-Up)](assets/ur5_rg2_closeup.png)
+
+<sub>Close-up of the simulated <strong>Universal Robots UR5 (6-DOF)</strong> arm and <strong>OnRobot RG2</strong> parallel-jaw gripper handling a wafer box above the conveyor and output bays.</sub>
+
+</div>
+
 ```mermaid
 flowchart LR
     A["Input Conveyor<br/>(0.16 m/s, +X)"] --> B{"Optical Sensor<br/>X ≥ 0.044 m"}
