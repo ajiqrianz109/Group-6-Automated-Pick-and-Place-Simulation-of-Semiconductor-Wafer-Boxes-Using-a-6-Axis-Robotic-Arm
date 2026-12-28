@@ -202,11 +202,11 @@ where $T_{\text{base,flange}} = T_{0,1} T_{1,2} T_{2,3} T_{3,4} T_{4,5} T_{5,6}$
 
 <div align="center">
 
-[![Watch Full Simulation Video](assets/thumb_full_sim.png)](assets/full_simulation.mp4)
+[![Full Synchronized Simulation (Auto-Playing)](assets/full_simulation.gif)](assets/full_simulation.mp4)
 
-**Direct File:** [`assets/full_simulation.mp4`](assets/full_simulation.mp4) &nbsp;|&nbsp; **Fallback Mirror:** [Google Drive *(add link)*](#) &nbsp;·&nbsp; [YouTube *(add link)*](#)
+**1080p MP4:** [`assets/full_simulation.mp4`](assets/full_simulation.mp4) &nbsp;|&nbsp; **Fallback Mirror:** [Google Drive *(add link)*](#) &nbsp;·&nbsp; [YouTube *(add link)*](#)
 
-<sub>GitHub sanitizes embedded <code>&lt;video&gt;</code> tags for relative repo files—click the preview thumbnail above to play or download the 1080p simulation MP4.</sub>
+<sub>Auto-plays and loops inline on GitHub with no start button (optimized 960×540 GIF, 10 fps, 49.3 s). Click the animation anytime to open or download the full 1080p MP4.</sub>
 
 </div>
 
