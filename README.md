@@ -104,7 +104,7 @@ flowchart LR
 | ![Top View](assets/cell_top_view.png) | ![Front View](assets/cell_front_view.png) | ![Isometric View](assets/cell_iso_view.png) |
 | **`assets/cell_top_view.png`** | **`assets/cell_front_view.png`** | **`assets/cell_iso_view.png`** |
 
-| Top View Simulation (Auto-Playing) | Front View Simulation (Auto-Playing) |
+| Top View Simulation  | Front View Simulation  |
 | :---: | :---: |
 | [![Top View Simulation](assets/top_view_clip.gif)](assets/top_view_clip.mp4) | [![Front View Simulation](assets/front_view_clip.gif)](assets/front_view_clip.mp4) |
 | [Open 1080p MP4 (`assets/top_view_clip.mp4`)](assets/top_view_clip.mp4) | [Open 1080p MP4 (`assets/front_view_clip.mp4`)](assets/front_view_clip.mp4) |
