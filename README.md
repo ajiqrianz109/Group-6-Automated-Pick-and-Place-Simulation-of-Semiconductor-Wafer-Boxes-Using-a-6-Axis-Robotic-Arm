@@ -1,8 +1,11 @@
 <div align="center">
 
+<img src="assets/ukm_logo.png" alt="The National University of Malaysia (UKM)" width="280">
+
 # Automated Pick-and-Place Simulation of Semiconductor Wafer Boxes Using a 6-Axis Robotic Arm
 
-**Manufacturing Automation Group Project (Group 6) — CoppeliaSim v4.10.0**
+**Subject: KKMM4833: Manufacturing Automation**  
+**Group 6 Project — CoppeliaSim v4.10.0**
 
 ![Platform](https://img.shields.io/badge/CoppeliaSim-v4.10.0-0D9488?style=for-the-badge)
 ![Robot](https://img.shields.io/badge/Robot-UR5_(6--DOF)-2563EB?style=for-the-badge)
@@ -10,6 +13,14 @@
 ![Physics](https://img.shields.io/badge/Bullet_2.78-20_Hz_(dt%3D0.05s)-334155?style=for-the-badge)
 ![Result](https://img.shields.io/badge/Transfers-3%2F3_Boxes-10B981?style=for-the-badge)
 ![Collisions](https://img.shields.io/badge/Collisions-0-16A34A?style=for-the-badge)
+
+### Prepared by
+
+| Name | Matric No. |
+| :--- | :---: |
+| **AHMAD RAZIQ IMRAN** | `A203514` |
+| **TEO CHII HERNG** | `A201447` |
+| **FARAH SYAMIMI BINTI ZULKEFLEE** | `A202870` |
 
 </div>
 
