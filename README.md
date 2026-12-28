@@ -85,10 +85,10 @@ flowchart LR
 | ![Top View](assets/cell_top_view.png) | ![Front View](assets/cell_front_view.png) | ![Isometric View](assets/cell_iso_view.png) |
 | **`assets/cell_top_view.png`** | **`assets/cell_front_view.png`** | **`assets/cell_iso_view.png`** |
 
-| Top View Simulation Clip | Front View Simulation Clip |
+| Top View Simulation (Auto-Playing) | Front View Simulation (Auto-Playing) |
 | :---: | :---: |
-| [![Top View Clip](assets/thumb_top_clip.png)](assets/top_view_clip.mp4) | [![Front View Clip](assets/thumb_front_clip.png)](assets/front_view_clip.mp4) |
-| [Watch Top View Clip (`assets/top_view_clip.mp4`)](assets/top_view_clip.mp4) | [Watch Front View Clip (`assets/front_view_clip.mp4`)](assets/front_view_clip.mp4) |
+| [![Top View Simulation](assets/top_view_clip.gif)](assets/top_view_clip.mp4) | [![Front View Simulation](assets/front_view_clip.gif)](assets/front_view_clip.mp4) |
+| [Open 1080p MP4 (`assets/top_view_clip.mp4`)](assets/top_view_clip.mp4) | [Open 1080p MP4 (`assets/front_view_clip.mp4`)](assets/front_view_clip.mp4) |
 
 <details>
 <summary><strong>View All 6 Camera Angles Combined</strong></summary>
