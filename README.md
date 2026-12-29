@@ -5,13 +5,16 @@
 </div>
 
 
-
+<div align="center">
+    
 ![Platform](https://img.shields.io/badge/CoppeliaSim-v4.10.0-0D9488?style=for-the-badge)
 ![Robot](https://img.shields.io/badge/Robot-UR5_(6--DOF)-2563EB?style=for-the-badge)
 ![Gripper](https://img.shields.io/badge/Gripper-OnRobot_RG2-4F46E5?style=for-the-badge)
 ![Physics](https://img.shields.io/badge/Bullet_2.78-20_Hz_(dt%3D0.05s)-334155?style=for-the-badge)
 ![Result](https://img.shields.io/badge/Transfers-3%2F3_Boxes-10B981?style=for-the-badge)
 ![Collisions](https://img.shields.io/badge/Collisions-0-16A34A?style=for-the-badge)
+
+</div>
 
 <div align="center">
 
