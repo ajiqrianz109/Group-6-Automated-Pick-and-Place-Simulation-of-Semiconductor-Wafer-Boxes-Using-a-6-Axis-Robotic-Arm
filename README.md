@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="assets/ukm_logo.png" alt="The National University of Malaysia (UKM)" width="260">
+<img src="assets/header_banner.jpeg" alt="KKMM4833: Manufacturing Automation - Group 6 Project" width="100%">
 
-**Subject: KKMM4833: Manufacturing Automation**  
+</div>
+
+**KKMM4833: Manufacturing Automation**  
 **Group 6 Project – CoppeliaSim v4.10.0**
 
 # Automated Pick-and-Place Simulation of Semiconductor Wafer Boxes Using a 6-Axis Robotic Arm
