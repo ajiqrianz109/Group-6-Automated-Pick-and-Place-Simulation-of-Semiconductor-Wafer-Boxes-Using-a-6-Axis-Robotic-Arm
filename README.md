@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header_banner.jpeg" alt="KKMM4833: Manufacturing Automation - Group 6 Project" width="100%">
+<img src="assets/header_banner.jpeg" alt="KKMM4833: Manufacturing Automation - Group 6 Project" width=280>
 
 </div>
 
@@ -318,12 +318,12 @@ The simulated Universal Robots UR5 and OnRobot RG2 pick-and-place workcell succe
 
 ## References
 
-1. KKMM4833 Manufacturing Automation, *Topic 6: Robotic Arm Position Analysis*, lecture slides.
-2. KKMM4833 Manufacturing Automation, *Topic 7-1: Introduction to Robot Arm Kinematics*, lecture slides.
-3. KKMM4833 Manufacturing Automation, *Topic 8-1b: Forward Kinematics*, lecture slides.
-4. KKMM4833 Manufacturing Automation, *Topic 8-2: Denavit–Hartenberg Algorithms*, lecture slides.
-5. KKMM4833 Manufacturing Automation, *Topic 8-5: Example of Robot Kinematics*, lecture slides.
-6. Coppelia Robotics — CoppeliaSim (`https://www.coppeliarobotics.com/`)
-7. ROS 2 Humble & Webots Tutorials (`https://docs.ros.org/en/humble/Tutorials/Advanced/Simulators/Webots/Installation-Windows.html`)
-8. MathWorks ROS 2 Getting Started (`https://www.mathworks.com/help/ros/ug/get-started-with-ros-2.html`)
-9. Cyberbotics (`https://cyberbotics.com/`)
+1. Coppelia Robotics — CoppeliaSim (`https://www.coppeliarobotics.com/`)
+2. ROS 2 Humble & Webots Tutorials (`https://docs.ros.org/en/humble/Tutorials/Advanced/Simulators/Webots/Installation-Windows.html`)
+3. MathWorks ROS 2 Getting Started (`https://www.mathworks.com/help/ros/ug/get-started-with-ros-2.html`)
+4. Cyberbotics (`https://cyberbotics.com/`)
+5. KKMM4833 Manufacturing Automation, *Topic 6: Robotic Arm Position Analysis*, lecture slides.
+6. KKMM4833 Manufacturing Automation, *Topic 7-1: Introduction to Robot Arm Kinematics*, lecture slides.
+7. KKMM4833 Manufacturing Automation, *Topic 8-1b: Forward Kinematics*, lecture slides.
+8. KKMM4833 Manufacturing Automation, *Topic 8-2: Denavit–Hartenberg Algorithms*, lecture slides.
+9. KKMM4833 Manufacturing Automation, *Topic 8-5: Example of Robot Kinematics*, lecture slides.
