@@ -53,7 +53,11 @@
 
 ## Introduction
 
-Semiconductor wafer boxes hold delicate silicon substrates where even minor vibrations, tilted grips, or airborne particulates can compromise yield. Manual transfer exposes operators to repetitive-motion fatigue and introduces inconsistent handling speeds and impact shocks. Deploying a **6-axis articulated collaborative arm** eliminates human contact in the transfer zone, maintains a smooth vertical top-down grip, and sustains repeatable cycle times.
+In the semiconductor manufacturing industry, the environment is ultra-clean room, meaning that even the smallest vibrations, tilted grips and the smallest particles in the air can affect wafer yield. To move sensitive silicon substrates from one process station to another, and from one assembly bay to another, semiconductor wafer transport boxes (e.g., carrier pods and wafer boxes) are used. The manual handling of these boxes caused human operators to suffer from repetitive-motion fatigue, and also provided inconsistent transfer speed, misalignment, and impact shock which could harm fragile wafer batches and lead to box fractures.
+
+Modern automatic assembly lines use 6-axis articulated collaborative robotic arms, like the Universal Robots UR5 with OnRobot RG2 gripper, to counterbalance these drawbacks. With 6 Degrees of Freedom, the robot can perform smooth and exact pick and place trajectories with a complete perpendicular movement. This removes human interaction in the critical clean area, ensures horizontal stability with minimal box tilt and allows for highly repeatable cycle times and throughputs to be maintained.
+
+The implementation and evaluation of an automatic pick-and-place simulation with the physics engine Bullet 2.78 in `CoppeliaSim v4.10.0`. The workcell combines a 6-axis UR5 arm with an input conveyor belt, an optical presence sensor and an output sorting station. The simulation highlights the system's precision, the compliance of the joint speeds, and the structural efficiency of the system for semiconductor logistics through rigorous modeling using Denavit-Hartenberg (DH) parameters, forward/inverse kinematic analysis, and trajectory optimization.
 
 | Component | Specification | Key Simulation Settings |
 | :--- | :--- | :--- |
