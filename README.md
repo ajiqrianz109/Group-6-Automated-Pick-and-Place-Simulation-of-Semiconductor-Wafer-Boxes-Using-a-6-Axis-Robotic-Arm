@@ -1,13 +1,12 @@
 <div align="center">
 
-<img src="assets/header_banner.jpeg" alt="Automated Pick-and-Place Simulation of Semiconductor Wafer Boxes Using a 6-Axis Robotic Arm" width="100%">
+<img src="assets/ukm_logo.png" alt="The National University of Malaysia (UKM)" width="260">
 
-</div>
+**Subject: KKMM4833: Manufacturing Automation**  
+**Group 6 Project – CoppeliaSim v4.10.0**
 
 # Automated Pick-and-Place Simulation of Semiconductor Wafer Boxes Using a 6-Axis Robotic Arm
 
-**Subject: KKMM4833: Manufacturing Automation**  
-**Group 6 Project — CoppeliaSim v4.10.0**
 
 ![Platform](https://img.shields.io/badge/CoppeliaSim-v4.10.0-0D9488?style=for-the-badge)
 ![Robot](https://img.shields.io/badge/Robot-UR5_(6--DOF)-2563EB?style=for-the-badge)
