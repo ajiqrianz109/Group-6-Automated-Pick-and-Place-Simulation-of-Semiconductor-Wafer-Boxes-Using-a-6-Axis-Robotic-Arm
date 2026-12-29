@@ -94,9 +94,11 @@ flowchart LR
 
 ## Problem Statement & Case Study
 
-**Problem Statement:** Manual transfer of delicate `0.45 kg` semiconductor wafer boxes risks micro-vibrations, excessive tilt, particle contamination, and inconsistent cycle times—degrading product quality and line predictability.
+**Problem Statement**  
+Manually transferring 0.45 kg semiconductor wafer boxes exposes delicate silicon substrates to micro-vibrations, excessive tilt, and particle contamination, while human fatigue creates inconsistent cycle times. Because even minor shocks or misalignments can reduce wafer yield, the line requires a smooth, repeatable handling method that maintains a strictly level grip and predictable throughput.
 
-**Case Study:** Automate the sequential transfer of **3 wafer boxes** (`0.140 × 0.140 × 0.100 m`, `0.040 m`-wide top handle) from a motorized input conveyor (`0.16 m/s` in `+X`, optical sensor stop at `X ≥ 0.044 m`) to **3 dedicated output bays** (`X = 0.540 m`, `Y = +0.2, 0, −0.2 m`, bay size `0.160 × 0.160 m`).
+**Case Study**  
+This project models an automated workcell in `CoppeliaSim v4.10.0` to sequentially transfer **three wafer boxes** (`0.140 × 0.140 × 0.100 m`, with a `0.040 m`-wide top handle) from a motorized input conveyor (`0.16 m/s` in `+X`, halted by an optical sensor at `X ≥ 0.044 m`) to **three dedicated output bays** (`0.160 × 0.160 m` each, located at `X = 0.540 m`, `Y = +0.2, 0, −0.2 m`)[cite: 2, 3]. Using a **6-axis Universal Robots UR5** fitted with an **OnRobot RG2 gripper**, the system executes top-down pick-and-place transfers while keeping box tilt under `0.50°` and avoiding collisions[cite: 2, 3].
 
 | Workcell Object | Dimensions (m) | Position `(X, Y, Z)` m | Operational Note |
 | :--- | :--- | :--- | :--- |
