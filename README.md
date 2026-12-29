@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header_banner.jpeg" alt="KKMM4833: Manufacturing Automation - Group 6 Project" width=280>
+<img src="assets/header_banner.jpeg" alt="KKMM4833: Manufacturing Automation - Group 6 Project" width=100%>
 
 </div>
 
