@@ -59,6 +59,7 @@ Modern automatic assembly lines use 6-axis articulated collaborative robotic arm
 
 The implementation and evaluation of an automatic pick-and-place simulation with the physics engine Bullet 2.78 in `CoppeliaSim v4.10.0`. The workcell combines a 6-axis UR5 arm with an input conveyor belt, an optical presence sensor and an output sorting station. The simulation highlights the system's precision, the compliance of the joint speeds, and the structural efficiency of the system for semiconductor logistics through rigorous modeling using Denavit-Hartenberg (DH) parameters, forward/inverse kinematic analysis, and trajectory optimization.
 
+
 | Component | Specification | Key Simulation Settings |
 | :--- | :--- | :--- |
 | **Robotic Arm** | **Universal Robots UR5** (6-DOF articulated cobot) | Base `[0, 0, 0.8200] m`, `±360°` joint limits, `60°/s` max speed |
