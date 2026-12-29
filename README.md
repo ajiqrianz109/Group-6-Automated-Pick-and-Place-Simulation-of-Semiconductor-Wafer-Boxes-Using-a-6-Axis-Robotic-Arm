@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/ukm_logo.png" alt="The National University of Malaysia (UKM)" width="280">
+<img src="assets/header_banner.jpeg" alt="Automated Pick-and-Place Simulation of Semiconductor Wafer Boxes Using a 6-Axis Robotic Arm" width="100%">
+
+</div>
 
 # Automated Pick-and-Place Simulation of Semiconductor Wafer Boxes Using a 6-Axis Robotic Arm
 
