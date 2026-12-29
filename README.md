@@ -18,7 +18,7 @@
 
 | Name | Matric No. |
 | :--- | :---: |
-| **AHMAD RAZIQ IMRAN** | `A203514` |
+| **AHMAD RAZIQ IMRAN BIN KAMARUL AZMAN** | `A203514` |
 | **TEO CHII HERNG** | `A201447` |
 | **FARAH SYAMIMI BINTI ZULKEFLEE** | `A202870` |
 
