@@ -47,7 +47,7 @@
 
 ## Declaration of AI
 
-> **This project utilized Gemini AI and Google Antigravity to assist with the creation and structuring of the GitHub repository, Markdown formatting, visual chart styling, and refining writing clarity. All CoppeliaSim v4.10.0 simulation modeling, scene configuration, parameter selection, Denavit-Hartenberg (DH) and kinematic calculations, and final verification were independently completed and reviewed by Group 6.
+> This project utilized Gemini AI and Google Antigravity to assist with the creation and structuring of the GitHub repository, Markdown formatting, visual chart styling, and refining writing clarity. All CoppeliaSim v4.10.0 simulation modeling, scene configuration, parameter selection, Denavit-Hartenberg (DH) and kinematic calculations, and final verification were independently completed and reviewed by Group 6.
 
 ---
 
